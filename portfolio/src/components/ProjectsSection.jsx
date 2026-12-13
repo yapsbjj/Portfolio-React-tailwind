@@ -24,12 +24,12 @@ const projects = [
 
     {
       id: 3,
-      title: "Project 3",
-      description: "description 1",
+      title: "Wedding Planner",
+      description: "Application who can make a E-invitation to the Weddong and to make a Table Plan for the dinner",
       image: "/projects/imageProject3.png",
-      tags: ["React", "Tailwind", "MongoDB"],
-      demoUrl: "#",
-      githubUrl: "#",  
+      tags: ["React", "CSS", "Javascript"],
+      demoUrl: "https://faire-part-mariage-pour-marc.vercel.app/",
+      githubUrl: "https://github.com/yapsbjj/Faire-Part-Mariage-Pour-Marc",  
     }
 ];
 
